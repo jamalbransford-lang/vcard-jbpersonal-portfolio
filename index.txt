@@ -41,21 +41,21 @@ My job is to build your website so that it is functional and user-friendly but a
 
 What i'm doing
 
-alt = design icon
-Web design
-The most modern and high-quality design made at a professional level.
+alt = video production icon
+Video Production & Editing
+I offer professional filming and editing services for commercials, events, or news-style features using industry-standard software.
 
-alt = Web development icon
-Web development
-High-quality development of sites at the professional level.
+alt = social media icon
+Social Media Management
+I can help organizations update and maintain their social media accounts, ensuring consistent posting and engagement across platforms.
 
-alt = mobile app icon
-Mobile apps
-Professional development of applications for iOS and Android.
+alt = media consulting icon
+Media Consulting & Training
+Drawing on my teaching experience, I can tutor individuals in photography, video editing, or public speaking for broadcast.
 
 alt = camera icon
-Photography
-I make high-quality photos of any category at a professional level.
+Event Photography
+I provide high-quality photography coverage for sports, community gatherings, and special events, capturing key moments professionally.
 
 
 ## testimonials
